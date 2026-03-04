@@ -3,13 +3,15 @@
 ## 1. Proje Adı ve Açıklaması
 **PREDİABET**, prediyabet (gizli şeker) riski taşıyan veya teşhisi konmuş bireylerin sağlık durumlarını takip etmelerini, bilinçlenmelerini ve sağlıklı bir yaşam tarzı sürmelerini desteklemek amacıyla geliştirilmiş kapsamlı bir mobil sağlık uygulamasıdır. 
 
-**Öne Çıkan Özellikler:**
-- **Kullanıcı Dostu Arayüz:** Sade, anlaşılır ve erişilebilir modern tasarım.
-- **Sağlık Takibi:** Vücut Kitle İndeksi (VKİ) hesaplama, adım sayar entegrasyonu ve günlük kalori/şeker tüketimi takibi.
-- **Risk Değerlendirmesi:** FINDRISK (Diyabet Risk Testi) ve benzeri anketlerle kullanıcıların güncel risk durumlarını analiz edip puanlama.
-- **Uzman Desteği:** Kullanıcıların sorularını doğrudan uzmanlara iletebileceği interaktif haberleşme arayüzü.
-- **Bilgilendirme ve Kılavuzlar:** Prediyabet hakkında detaylı içerikler ve sıkça sorulan sorulara (SSS) anlık erişim.
-- **Kişiselleştirilmiş İstatistikler:** Geçmiş test sonuçlarının ve günlük tüketimin grafikler aracılığıyla görselleştirilmesi.
+**Uygulama Temel Özellikleri ve Kullanım Amaçları:**
+
+- **📊 Vücut Kitle İndeksi (VKİ) Hesaplama ve Takip:** Kullanıcının boy ve kilo verilerine dayanarak VKİ değerini hesaplar. Bu özellik, kişilerin riskli kilo gruplarında olup olmadığını fark etmesine ve ideal kilo standartlarına ulaşma hedefini belirlemelerine yarar.
+- **⚕️ Risk Değerlendirme Testleri (Örn: FINDRISK):** Bilimsel geçerliliği olan diyabet risk anketlerini içerir. Kullanıcıların verdikleri cevaplara göre onlara bir risk skoru çıkarır ve olası bir şeker hastalığı veya prediyabet tehlikesine karşı erken uyarıda bulunur.
+- **👣 Adımsayar (Günlük Aktivite Takibi):** Fiziksel hareketliliği artırmayı teşvik etmek için günlük adım sayısını takip eder ve belirlenen günlük adım hedeflerine ulaşılmasını motive ederek aktif bir yaşam tarzı alışkanlığı kazandırır.
+- **🍽️ Besin ve Kalori Takibi:** Kullanıcıların öğünlerini uygulamaya girerek gün içinde aldıkları toplam **Kalori (kcal)** ve **Şeker (g)** miktarını ölçmelerine yardımcı olur. Şeker alımının sınırlandırılması prediyabette kritik olduğundan bu özellik zararlı karbonhidrat/şeker alımına karşı bireyi bilinçlendirir.
+- **📈 Görsel İstatistikler:** Geçmiş anket sonuçlarını, güncel kilo değişimlerini ve besin verilerini anlaşılır grafiklerle (ör. Line Chart) gösterir. Kullanıcının önceki duruma göre ne kadar gelişme/ilerleme kaydettiğini somut olarak analiz etmesini sağlar.
+- **💬 Uzmana Sor:** Sağlık profesyonellerine (doktor, diyetisyen vb.) uygulama üzerinden direkt soru sormaya ve mesajlaşmaya olanak tanıyan özel bir arayüzdür. Kullanıcının sağlığı hakkındaki kafa karışıklıklarını güvenilir bir uzmanın önerisiyle hızlıca gidermesine yardımcı olur.
+- **📚 Bilgi Bankası ve Kılavuzlar:** Prediyabet nedir, doğru egzersiz nasıl yapılır ve diyabet dostu beslenme nasıl olmalıdır gibi konularda güvenilir içerikler barındırır. Web aramalarındaki bilgi kirliliğini önleyerek doğru bilinçlendirmeyi sağlar.
 
 ## 2. Yerelde Nasıl Çalıştıracağım?
 
@@ -61,14 +63,14 @@ Projeyi doğrudan native Android kodlarıyla Android Studio üzerinden çalışt
 
 ## 3. Uygulama Videosu
 
-### Youtube liste dışı uygulama çalışıyorken çekilmiş kısa (max 1 dk) video
-[Video Linki Buraya Gelecek]
+### Youtube video
+[https://www.youtube.com/shorts/bdlrJiTQSqE]
 
 ## 4. APK/IPA Dosyaları
 
 Aşağıdaki bağlantılardan uygulamanın en güncel kurulum dosyalarına ulaşabilirsiniz:
 
-- **Android (APK):** [APK İndirme Linki Buraya Gelecek]
+- **Android (APK):** [PREDİABET APK İndir (Expo)](https://expo.dev/accounts/begummmm/projects/Prediabet/builds/393a3886-c3f9-424e-ba1d-9b19cf0c25dd)
 - **iOS (IPA):** [IPA İndirme Linki Buraya Gelecek] *(Not: Apple Developer hesabı ve TestFlight süreci gerektirir)*
 
 > **Bilgilendirme Notu: Nasıl APK Oluşturulur?**
