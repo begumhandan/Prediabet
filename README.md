@@ -66,22 +66,11 @@ Projeyi doğrudan native Android kodlarıyla Android Studio üzerinden çalışt
 ### Youtube video
 [https://www.youtube.com/shorts/bdlrJiTQSqE]
 
-## 4. APK/IPA Dosyaları
+## 4. APK Kurulum Dosyası
 
-Aşağıdaki bağlantılardan uygulamanın en güncel kurulum dosyalarına ulaşabilirsiniz:
+Bu uygulama tam bir mobil proje olduğu için .apk uzantılı kurulum dosyasına sahiptir. Expo EAS (Expo Application Services) kullanılarak doğrudan Android telefonlara indirilebilir hale getirilmiştir.
 
-- **Android (APK):** [PREDİABET APK İndir (Expo)](https://expo.dev/accounts/begummmm/projects/Prediabet/builds/393a3886-c3f9-424e-ba1d-9b19cf0c25dd)
-- **iOS (IPA):** [IPA İndirme Linki Buraya Gelecek] *(Not: Apple Developer hesabı ve TestFlight süreci gerektirir)*
-
-> **Bilgilendirme Notu: Nasıl APK Oluşturulur?**
->
-> Projeyi test etmek amaçlı APK formatına dönüştürmek için 2 farklı yol kullanabilirsiniz:
-> 
-> **1. Expo EAS (Bulut Tabanlı) Üzerinden:** 
-> Terminale sırasıyla `npm install -g eas-cli` yazarak CLI aracını kurun. Ardından `eas login` ile Expo hesabınıza giriş yapın. Son olarak `eas build -p android --profile preview` komutunu çalıştırın. Bulut üzerinde derleme tamamlandığında konsolda size bir APK indirme linki sunulacaktır.
->
-> **2. Android Studio (Yerel Bilgisayar) Üzerinden:** 
-> Projenizde `npx expo prebuild` komutunu çalıştırarak `android/` klasörünü oluşturun. Bu klasörü Android Studio üzerinde açın. Üst menü çubuğundan **Build > Build Bundle(s) / APK(s) > Build APK(s)** adımlarını takip edin. Derleme bittiğinde oluşturulan `.apk` dosyası bilgisayarınızın ilgili `android/app/build/...` dizinlerinde belirecektir.
+Derlenmiş en güncel Android APK Dosyasına ulaşmak ve indirmek için [Buraya Tıklayın](https://expo.dev/accounts/begummmm/projects/Prediabet/builds/393a3886-c3f9-424e-ba1d-9b19cf0c25dd). (Linke gittiğinizde "Download" veya "Install" butonuna basarak telefonunuza kurabilirsiniz).
 
 ---
 
